@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
-*{
+* {
     margin: 0px;
     padding: 0px;
     box-sizing: border-box;
@@ -9,11 +9,11 @@
     color: #B8BCCC;
 }
 
-.starting-page{
+.starting-page {
     display: flex;
 }
 
-.intro-half{
+.intro-half {
     width: 49vw;
     height: 100vh;
     background-color: black;
@@ -23,7 +23,7 @@
     gap: 20px;
 }
 
-.intro-header{
+.intro-header {
     color: #575A85;
     font-family: "Montserrat", sans-serif;
     font-weight: 700;
@@ -31,23 +31,23 @@
     font-size: 2.25rem;
 }
 
-.intro-para{
+.intro-para {
     font-size: 1.5rem;
 }
 
-.intro-image-container{
+.intro-image-container {
     height: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 
-.intro-image{
+.intro-image {
     height: 60%;
     width: auto;
 }
 
-.ip-address-half{
+.ip-address-half {
     width: 51vw;
     height: 100vh;
     background-color: #575A85;
@@ -59,14 +59,14 @@
     gap: 20px;
 }
 
-.ip-address-header{
+.ip-address-header {
     font-weight: 700;
     font-style: Bold;
     font-size: 2.25rem;
     text-align: center;
 }
 
-.get-started{
+.get-started {
     font-size: 1.6rem;
     background: none;
     padding: 10px 70px;
@@ -76,11 +76,59 @@
     transition: 0.3s ease-in-out;
 }
 
-.get-started:hover{
+.get-started:hover {
     color: white;
     border-color: white;
 }
 
+@media screen and (max-width: 1024px) {
+    .starting-page {
+        flex-direction: column;
+    }
 
+    .intro-half,
+    .ip-address-half {
+        width: 100%;
+        height: auto;
+        /* Allows content to dictate height */
+        min-height: 50vh;
+        /* Ensures each section takes at least half the viewport height */
+        padding: 40px 20px;
+        /* Reduced padding for mobile */
+    }
 
+    .intro-header {
+        font-size: 1.8rem;
+        text-align: center;
+    }
 
+    .intro-para {
+        font-size: 1.1rem;
+        text-align: center;
+    }
+
+    /* Ensure image container has height so the image displays correctly */
+    .intro-image-container {
+        height: 300px;
+        margin-top: 20px;
+    }
+
+    .intro-image {
+        height: 100%;
+        width: auto;
+    }
+
+    .ip-address-half {
+        padding: 60px 20px;
+        justify-content: center;
+    }
+
+    .ip-address-header {
+        font-size: 1.8rem;
+    }
+
+    .get-started {
+        font-size: 1.2rem;
+        padding: 12px 50px;
+    }
+}
