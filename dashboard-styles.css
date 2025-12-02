@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/* --- Reset & Base Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #B8BCCC;
+}
+
+/* --- Layout Utilities --- */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* --- SECTION 1: Top Info Bar (Black) --- */
+.top-info {
+    padding: 30px 20px;
+    background-color: #000;
+}
+
+.ip-display {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: hsla(228, 16%, 76%, 0.5);
+}
+
+.ip-display span{
+    color: #B8BCCC;
+}
+
+.info-grid {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    font-size: 20px;
+    font-weight: 700;
+    color: hsla(228, 16%, 76%, 0.5);
+}
+
+.info-col p {
+    margin-bottom: 8px;
+}
+
+.info-col span {
+    font-weight: 700;
+}
+
+/* --- SECTION 2: Map & User Details (Purple/Slate) --- */
+.hero-section {
+    background-color: #575A85;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.hero-section h2 {
+    font-size: 40px;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.map-container {
+    width: 90%;
+    max-width: 800px;
+    height: 350px;
+    margin: 0 auto 40px auto;
+    background-color: #FFFF;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Placeholder for actual map image */
+.map-placeholder-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+
+/* --- SECTION 3: Post Offices (Black) --- */
+.po-title, .more-info-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.details-list {
+    text-align: left;
+    max-width: 800px;
+    margin: 20px 0px;
+    opacity: 0.5;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 2;
+}
+
+.details-list span {
+    color: #B8BCCC;
+    font-weight: 400;
+    margin-left: 10px;
+}
+
+.post-office-section {
+    padding: 40px 0;
+    background-color: #000;
+}
+
+
+.search-container {
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+    position: relative;
+}
+
+.search-container i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #aaa;
+}
+
+.search-input {
+    width: 100%;
+    padding: 12px 12px 12px 40px;
+    background-color: #000;
+    border: 1px solid #333;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 14px;
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: #555a8f;
+}
+
+/* Grid for cards */
+.card-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* Two columns */
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.card {
+    background-color: #555a8f;
+    /* Same purple as hero section */
+    padding: 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.card div {
+    margin-bottom: 5px;
+    color: #ccc;
+}
+
+.card span {
+    color: #fff;
+    font-weight: 500;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .info-grid {
+        flex-direction: column;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+        /* Single column on mobile */
+    }
+}

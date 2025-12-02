@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Location & Post Office Dashboard</title>
+    <!-- FontAwesome for the search icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="dashboard-styles.css">
+</head>
+<body>
+
+    <!-- 1. Top Info Section -->
+    <header class="top-info container">
+        <div class="ip-display">
+            IP Address : <span id="ip-address"></span>
+        </div>
+        
+        <div class="info-grid">
+            <div class="info-col">
+                <p>Lat: <span id="lat"></span></p>
+                <p>Long: <span id="long"></span></p>
+            </div>
+            <div class="info-col">
+                <p>City: <span id="city"></span></p>
+                <p>Region: <span id="region"></span></p>
+            </div>
+            <div class="info-col">
+                <p>Organisation: <span id="org"></span></p>
+                <p>Hostname: <span id="hostname"></span></p>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. Hero / Map Section -->
+    <section class="hero-section">
+        <div class="container">
+            <h2>Your Current Location</h2>
+            
+            <div class="map-container" id="map-container">
+    
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Post Offices Section -->
+    <section class="post-office-section">
+        <div class="container">
+            <h3 class="more-info-title">More Information About You</h3>
+            
+            <div class="details-list">
+                <p>Time Zone: <span id="timezone"></span></p>
+                <p>Date And Time: <span id="datetime"></span></p>
+                <p>Pincode: <span id="pincode"></span></p>
+                <p>Message: <span id="message">Number of pincode(s) found:</span></p>
+            </div>
+        
+            <h3 class="po-title">Post Offices Near You</h3>
+            
+            <div class="search-container">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" class="search-input" id="search-input" placeholder="Search By Name">
+            </div>
+
+            <!-- 
+               This grid is to be populated by JS. 
+            -->
+            <div class="card-grid" id="card-grid">
+                
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
